@@ -1,0 +1,18 @@
+{
+  "run": 49052766787,
+  "commit": "74de710b32ce23e0348abfc04bf97e08896f992f",
+  "tests_passed": 15,
+  "processed": 12,
+  "rejected": 0,
+  "high_priority": 4,
+  "human_review": 6,
+  "correct": 12,
+  "accuracy": 1,
+  "categories": {
+    "access": 2,
+    "billing": 2,
+    "technical": 3,
+    "security": 3,
+    "other": 2
+  }
+}
