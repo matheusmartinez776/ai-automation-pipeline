@@ -1,0 +1,13 @@
+id,subject,description,expected_category
+T001,Password reset,Cannot login to account,access
+T002,Invoice error,Incorrect invoice amount,billing
+T003,VPN failure,VPN connection fails,technical
+T004,Phishing alert,Suspected phishing email,security
+T005,New account,Need account access,access
+T006,Refund request,Request refund for duplicate charge,billing
+T007,Application crash,Application crash on startup,technical
+T008,Malware alert,Possible malware on laptop,security
+T009,General inquiry,Need office directions,other
+T010,Service outage,Production outage affects all users,technical
+T011,Unknown request,Please help with an unspecified issue,other
+T012,Compromised account,Account compromised by attacker,security
